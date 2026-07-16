@@ -1,0 +1,41 @@
+# ==========================================
+# SMART PATHFINDING VISUALIZER CONFIGURATION
+# ==========================================
+
+# Window
+WINDOW_TITLE = "Smart Pathfinding Visualizer"
+WINDOW_WIDTH = 1280
+WINDOW_HEIGHT = 800
+
+# Grid
+ROWS = 20
+COLS = 20
+CELL_SIZE = 30
+
+# Animation
+ANIMATION_SPEED = 30
+
+# Colors
+BACKGROUND_COLOR = "#1E1E2E"
+PANEL_COLOR = "#2B2D42"
+
+GRID_LINE_COLOR = "#313244"
+EMPTY_COLOR = "#45475A"
+
+START_COLOR = "#22C55E"
+GOAL_COLOR = "#EF4444"
+
+WALL_COLOR = "#111827"
+
+VISITED_COLOR = "#60A5FA"
+PATH_COLOR = "#FACC15"
+
+TEXT_COLOR = "#FFFFFF"
+
+BUTTON_COLOR = "#3B82F6"
+BUTTON_TEXT_COLOR = "#FFFFFF"
+
+STATUS_READY = "Ready"
+STATUS_RUNNING = "Finding Path..."
+STATUS_FOUND = "Path Found!"
+STATUS_NOT_FOUND = "No Path Found"
